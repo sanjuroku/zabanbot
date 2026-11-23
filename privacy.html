@@ -314,7 +314,7 @@ footer a, footer button {
     <li>Gift records created via <code>/gift</code>: the giver's Discord user ID and display name are stored with the gift-version prize and permanently shown as a "from …" tag wherever the recipient displays that prize (collection, profile card, fortune card, share card)</li>
     <li>Giveaway records created via <code>/giveaway</code> or the <code>咋办抽奖</code> trigger: the host's user ID, the giveaway's title, prize and description text, the entry settings, and the user IDs of entrants and winners</li>
     <li>Server settings configured by server administrators (e.g. welcome message channel and text via <code>/msg welcomemsg</code>, drink-water reminder channels/threads and intervals via <code>/msg drinkwater</code>, and the server-wide default language); these are tied to the server and channels, not to individual users</li>
-    <li>Channel alert subscriptions for <code>/news freegames</code> and <code>/news gamenews</code>: the channel and server, the user ID of the admin who turned it on, when, and the chosen translation language, plus a record of which news items have already been posted in that channel (so the same item isn't posted twice)</li>
+    <li>Channel alert subscriptions for <code>/news freegames</code> and <code>/news gamenews</code>: the channel and server, the user ID of the admin who turned it on, when, the chosen translation language and (for <code>/news gamenews</code>) which news sources the channel follows, plus a record of which news items have already been posted in that channel (so the same item isn't posted twice)</li>
     <li>For <code>/aww</code>: the IDs of the last 20 Reddit posts you were shown, so you don't keep getting the same ones</li>
     <li>Timestamps and context of interactions (server name, channel name, command used), which are also counted into internal usage statistics (for example, which days the bot was used and roughly how much AI processing requests took)</li>
   </ul>
@@ -370,14 +370,14 @@ footer a, footer button {
     <li><strong>Web search:</strong> when you ask <code>/ask</code> about something current (or turn on its <code>search</code> option, or use a trigger like <code>咋办搜一下</code>), your question may be passed to OpenAI's web search tool, which searches the public web to answer it.</li>
     <li><strong>Content moderation:</strong> your input to AI features (including attached images) is checked with OpenAI's moderation API before a response is generated.</li>
     <li><strong>Time parsing:</strong> the time description you enter in <code>/timestamp</code> is sent to OpenAI to interpret it.</li>
-    <li><strong>Game news translation:</strong> public headlines and summaries for <code>/news gamenews</code> are sent to OpenAI to be translated. No user data is included.</li>
+    <li><strong>Game news translation:</strong> public headlines and summaries for <code>/news gamenews</code> (including the game names and introductions in the New Games Hub daily digest) are sent to OpenAI to be translated. No user data is included.</li>
   </ul>
   <p>In addition, certain commands send query requests to the following third-party services. These requests may include search terms or command options you provide, but do not include personal profile data:</p>
   <ul>
     <li><strong>Reddit</strong> – for the <code>/aww</code> command (fetches public hot posts from curated animal-themed subreddits; only non-NSFW, non-stickied posts are used) and <code>/dailyfact</code> (fetches public top posts from r/todayilearned and r/mildlyinteresting; only non-NSFW posts are used). Reddit videos are downloaded and re-uploaded to Discord so they can play there</li>
-    <li><strong>Steam</strong> – for the <code>/steam</code> command (prices, review statistics, screenshots) and the extra details on <code>/news freegames</code> alerts</li>
+    <li><strong>Steam</strong> – for the <code>/steam</code> command (prices, review statistics, screenshots), the extra details on <code>/news freegames</code> alerts, and the game cover images that the bot puts into the New Games Hub daily digest picture</li>
     <li><strong>IsThereAnyDeal</strong> – for <code>/news freegames</code> and the all-time low shown by <code>/steam</code> (sends the Steam game ID and a country code for the selected region; no user data)</li>
-    <li><strong>電ファミニコゲーマー (news.denfaminicogamer.jp)</strong> – for <code>/news gamenews</code> (fetches the site's public RSS feed; no user-provided input is sent)</li>
+    <li><strong>Game news sites</strong> – for <code>/news gamenews</code>: 電ファミニコゲーマー (news.denfaminicogamer.jp), 机核 (gcores.com), Thinky Games (thinkygames.com) and New Games Hub (new-game.fenx.work). The bot only fetches each site's public RSS feed; no user-provided input is sent</li>
     <li><strong>NeoDB</strong> – for the <code>/neodb</code> and <code>/roll media</code> commands</li>
     <li><strong>Bangumi (bgm.tv)</strong> – for the <code>/bangumi</code> and <code>/roll bangumi</code> commands</li>
     <li><strong>Wikipedia</strong> – for the <code>/roll wiki</code> command and <code>/dailyfact</code> (fetches article summaries and thumbnails from the Wikipedia REST API)</li>
