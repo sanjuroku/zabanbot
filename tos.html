@@ -282,8 +282,8 @@ footer a, footer button {
   <div class="page-header-inner">
     <div class="page-eyebrow">Legal</div>
     <h1>Terms of Service</h1>
-    <p class="sub">These Terms govern your use of Echo's Bot (also referred to as "咋办bot"), a Discord bot providing AI chat, daily fortunes and tarot readings, a virtual gacha machine, book / film / game lookups, giveaways, and other community tools. By using this bot, you agree to comply with these Terms.</p>
-    <p class="sub" style="margin-top:0.5rem;">Last updated: October 25, 2026</p>
+    <p class="sub">These Terms govern your use of Echo's Bot (also referred to as "咋办bot"), a Discord bot providing AI chat, daily fortunes and tarot readings, a virtual gacha machine, book / film / game lookups, free-game alerts and game news, giveaways, and other community tools. By using this bot, you agree to comply with these Terms.</p>
+    <p class="sub" style="margin-top:0.5rem;">Last updated: November 23, 2026</p>
   </div>
 </div>
 
@@ -295,6 +295,7 @@ footer a, footer button {
   <h2>2. Usage</h2>
   <p>Echo's Bot is provided as-is for entertainment and informational purposes. Users are expected to use the bot respectfully and not exploit or abuse its functionality.</p>
   <p>AI-generated responses (including GPT replies, tarot interpretations, and fortune results) are for entertainment purposes only and do not constitute professional advice of any kind, including but not limited to medical, legal, financial, or psychological advice. Divination results (including tarot readings and daily fortunes) are purely for entertainment and should not be relied upon as predictions or guidance of any kind.</p>
+  <p>Translations made by the bot — including the translated game news in <code>/news gamenews</code> — are machine-generated and may be inaccurate. Treat them as a reference and check the original when it matters.</p>
 
   <h2>3. Virtual Currency and Gacha System</h2>
   <p>Echo's Bot includes a virtual currency system ("Zacoins" / 咋办币) and a gacha (randomized reward) system accessible via <code>/gacha</code> and <code>/fortune</code>.</p>
@@ -313,27 +314,36 @@ footer a, footer button {
     <li>Giveaways must not be used for scams, phishing, collecting personal information, or any other deceptive purpose.</li>
   </ul>
 
-  <h2>5. Restrictions</h2>
+  <h2>5. Channel Alerts and Zaban Barriers</h2>
+  <ul>
+    <li>Server admins can turn on channel alerts (<code>/news freegames</code>, <code>/news gamenews</code>). Whoever turns them on is responsible for them being appropriate for that channel, and can turn them off at any time.</li>
+    <li>Game news shows only each article's headline, summary and image, with a link back to the original. The articles themselves belong to their publishers.</li>
+    <li>A Zaban barrier (<code>咋办结界</code>) changes how 咋办 talks to everyone in that thread or channel. Whoever sets it up is responsible for its content; barrier settings go through the same content moderation as other AI input and must follow these Terms.</li>
+  </ul>
+
+  <h2>6. Restrictions</h2>
   <p>You must not:</p>
   <ul>
     <li>Use the bot for unlawful, harmful, or malicious purposes.</li>
     <li>Attempt to spam, overload, or otherwise disrupt the bot's functionality.</li>
-    <li>Use commands such as <code>/setrole</code> or <code>/ask</code> to prompt the bot to generate content that is illegal, harmful, or violates Discord's Terms of Service.</li>
+    <li>Use commands such as <code>/setrole</code> or <code>/ask</code>, or Zaban barrier settings, to prompt the bot to generate content that is illegal, harmful, or violates Discord's Terms of Service.</li>
     <li>Attempt to jailbreak or manipulate the bot's AI to bypass its content guidelines.</li>
     <li>Use the bot to harass, impersonate, or harm other users.</li>
     <li>Exploit bugs or unintended behaviors to gain Zacoins, gacha items, or any other in-bot advantage.</li>
-    <li>Abuse giveaways, reminders, or other automated features to spam a server or its members.</li>
+    <li>Abuse giveaways, reminders, channel alerts, or other automated features to spam a server or its members.</li>
   </ul>
 
-  <h2>6. Third-Party Services</h2>
+  <h2>7. Third-Party Services</h2>
   <p>Echo's Bot integrates with the following third-party services to provide its features:</p>
   <ul>
-    <li><strong>OpenAI</strong> – Powers AI chat (including web search), translation, tarot and fortune readings, time parsing for <code>/timestamp</code>, and content moderation. Your messages are transmitted to OpenAI's API and are subject to <a href="https://openai.com/policies/terms-of-use">OpenAI's Terms of Use</a>.</li>
+    <li><strong>OpenAI</strong> – Powers AI chat (including web search), translation (including game news), tarot and fortune readings, time parsing for <code>/timestamp</code>, and content moderation. Your messages are transmitted to OpenAI's API and are subject to <a href="https://openai.com/policies/terms-of-use">OpenAI's Terms of Use</a>.</li>
     <li><strong>Reddit</strong> – Used for the <code>/aww</code> command and <code>/dailyfact</code> to fetch public posts. Only non-NSFW, non-stickied posts with sufficient community engagement are used.</li>
-    <li><strong>Steam</strong> – Used for the <code>/steam</code> command to retrieve game pricing information.</li>
+    <li><strong>Steam</strong> – Used for the <code>/steam</code> command and <code>/news freegames</code> alerts to retrieve game prices, review statistics, screenshots and other store information.</li>
+    <li><strong>IsThereAnyDeal</strong> – Used for <code>/news freegames</code> and the all-time low shown by <code>/steam</code>.</li>
+    <li><strong>電ファミニコゲーマー</strong> – Used for <code>/news gamenews</code> to retrieve the site's public news feed.</li>
     <li><strong>NeoDB</strong> – Used for the <code>/neodb</code> and <code>/roll media</code> commands to retrieve media information.</li>
     <li><strong>Bangumi (bgm.tv)</strong> – Used for the <code>/bangumi</code> and <code>/roll bangumi</code> commands to retrieve anime, book, game, and music information.</li>
-    <li><strong>Open Trivia Database</strong> – Used for the <code>/trivia</code> command.</li>
+    <li><strong>Open Trivia Database</strong> and <strong>The Trivia API</strong> – Used for the <code>/trivia</code> command.</li>
     <li><strong>Wikipedia</strong> – Used for the <code>/roll wiki</code> and <code>/dailyfact</code> commands to retrieve article summaries and thumbnails.</li>
     <li><strong>Futility Closet</strong> – Used for the <code>/dailyfact</code> command to retrieve public RSS feed entries.</li>
     <li><strong>萌娘百科 (MoeGirl)</strong> – Used for the <code>/moewiki</code> and <code>/roll moewiki</code> commands to retrieve encyclopedia article content. Accessed via <code>moegirl.icu</code>.</li>
@@ -342,27 +352,27 @@ footer a, footer button {
   </ul>
   <p>The developer is not responsible for the availability, accuracy, or policies of these third-party services.</p>
 
-  <h2>7. Intellectual Property</h2>
+  <h2>8. Intellectual Property</h2>
   <p>The bot avatar is created by <a href="https://misskey.io/@ikkiiki1104">@ikkiiki1104@misskey.io</a>. All rights remain with the original artist; it is used with attribution and in good faith. If you are a rights holder and would like any artwork removed, please contact us at <a href="mailto:kuroniko07@gmail.com">kuroniko07@gmail.com</a> and we will comply promptly.</p>
   <p>The Zabanbot app avatar is based on artwork by <a href="https://misskey.io/@nmsm">@nmsm@misskey.io</a>, used under the <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a>.</p>
-  <p>These Terms do not grant users any license to copy, redistribute, or create derivative works from these artworks. Content retrieved through third-party services (artworks, images, article excerpts, ratings, etc.) remains the property of its respective owners.</p>
+  <p>These Terms do not grant users any license to copy, redistribute, or create derivative works from these artworks. Content retrieved through third-party services (artworks, images, article excerpts, news headlines and summaries, ratings, etc.) remains the property of its respective owners.</p>
 
-  <h2>8. Availability</h2>
+  <h2>9. Availability</h2>
   <p>The bot's services are offered without any guarantees of uptime, reliability, or continued support. Features may be added, removed, or modified at any time without notice.</p>
 
-  <h2>9. Data Collection</h2>
+  <h2>10. Data Collection</h2>
   <p>Echo's Bot collects and stores certain data to provide its features. For full details on what data is collected, how it is used, and how to request deletion, please refer to our <a href="privacy.html">Privacy Policy</a>.</p>
 
-  <h2>10. Termination</h2>
+  <h2>11. Termination</h2>
   <p>The bot owner reserves the right to block or ban users who violate these Terms or misuse the bot in any way.</p>
 
-  <h2>11. Disclaimer</h2>
+  <h2>12. Disclaimer</h2>
   <p>Echo's Bot is provided "as is" and without warranties of any kind, either express or implied. The developer is not liable for any damages arising from your use of the bot, including any reliance on AI-generated content.</p>
 
-  <h2>12. Changes to the Terms</h2>
+  <h2>13. Changes to the Terms</h2>
   <p>The developer reserves the right to update or modify these Terms at any time without prior notice. Continued use of the bot after changes have been posted constitutes your acceptance of the revised Terms.</p>
 
-  <h2>13. Contact</h2>
+  <h2>14. Contact</h2>
   <p>If you have questions about these Terms, you may contact the developer via email: <a href="mailto:kuroniko07@gmail.com">kuroniko07@gmail.com</a>, or on GitHub: <a href="https://github.com/sanjuroku">github.com/sanjuroku</a>.</p>
 
 </div>

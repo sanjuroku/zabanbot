@@ -291,7 +291,7 @@ footer a, footer button {
     <div class="page-eyebrow">Legal</div>
     <h1>Privacy Policy</h1>
     <p class="sub">This Privacy Policy describes how Echo's Bot (also referred to as "咋办Bot") collects, uses, and protects your information when you interact with the bot on Discord.</p>
-    <p class="sub" style="margin-top:0.5rem;">Last updated: October 25, 2026</p>
+    <p class="sub" style="margin-top:0.5rem;">Last updated: November 23, 2026</p>
   </div>
 </div>
 
@@ -303,6 +303,7 @@ footer a, footer button {
     <li>Your Discord user ID and username</li>
     <li>Your input (e.g., prompts, command options, or images attached to <code>/ask</code>) and the corresponding GPT responses</li>
     <li>Custom AI role settings set via <code>/setrole</code></li>
+    <li>Zaban barrier settings (<code>咋办结界</code>): the persona text set for a thread or channel, the user ID of whoever set it, and when. While a barrier is up, your <code>/ask</code> conversation history and summary there are kept as a separate copy, apart from your usual ones</li>
     <li>Language preference set via <code>/language</code> (Simplified Chinese / Traditional Chinese / English / Japanese)</li>
     <li>Profile card data provided via <code>/mycard</code> (also accessible via <code>/hellohowareyou</code> or the <code>咋办我是谁</code> message trigger), including nickname, pronouns, bio, location/timezone, linked game accounts (Steam, Nintendo, PlayStation), and an optional pool of up to 10 "showcased" gacha items (one is picked at random to display on your card)</li>
     <li>Your timezone offset set via <code>/settimezone</code>, used to decide when your daily check-in resets and to interpret times you enter (e.g. for <code>/timestamp</code> and giveaways)</li>
@@ -313,25 +314,29 @@ footer a, footer button {
     <li>Gift records created via <code>/gift</code>: the giver's Discord user ID and display name are stored with the gift-version prize and permanently shown as a "from …" tag wherever the recipient displays that prize (collection, profile card, fortune card, share card)</li>
     <li>Giveaway records created via <code>/giveaway</code> or the <code>咋办抽奖</code> trigger: the host's user ID, the giveaway's title, prize and description text, the entry settings, and the user IDs of entrants and winners</li>
     <li>Server settings configured by server administrators (e.g. welcome message channel and text via <code>/msg welcomemsg</code>, drink-water reminder channels/threads and intervals via <code>/msg drinkwater</code>, and the server-wide default language); these are tied to the server and channels, not to individual users</li>
-    <li>Timestamps and context of interactions (server name, channel name, command used)</li>
+    <li>Channel alert subscriptions for <code>/news freegames</code> and <code>/news gamenews</code>: the channel and server, the user ID of the admin who turned it on, when, and the chosen translation language, plus a record of which news items have already been posted in that channel (so the same item isn't posted twice)</li>
+    <li>For <code>/aww</code>: the IDs of the last 20 Reddit posts you were shown, so you don't keep getting the same ones</li>
+    <li>Timestamps and context of interactions (server name, channel name, command used), which are also counted into internal usage statistics (for example, which days the bot was used and roughly how much AI processing requests took)</li>
   </ul>
-  <p><strong>Message reading scope &amp; opt-out:</strong> The bot reads message content to detect the "咋办" keyword trigger or explicit command invocations; other messages are ignored and never stored. You can fully opt out of keyword responses at any time with the <code>/trigger</code> command. The only exception is <strong>giveaways</strong> (see below).</p>
+  <p><strong>Message reading scope &amp; opt-out:</strong> The bot reads message content to detect the "咋办" keyword trigger or explicit command invocations; other messages are ignored and never stored. When a message says "咋办" followed by a word the bot doesn't recognize, only that short word (up to about 10 characters after "咋办") and how often it comes up are counted, so the developer can see which trigger words people expect — it is not linked to who sent it. You can fully opt out of keyword responses at any time with the <code>/trigger</code> command. The only exception is <strong>giveaways</strong> (see below).</p>
   <p><strong>Giveaways:</strong> While a giveaway that uses "reply" or "keyword" entry is running, the bot reads the message history and new messages of that channel or thread to work out who has entered; for "reaction" entry it reads who reacted to the giveaway message. Only the authors' user IDs are stored in the giveaway record — message text is held briefly in memory to check for the keyword and is never written to disk. The list of entrants and the winners are shown publicly in the giveaway message. Images added to a giveaway are uploaded as attachments to the giveaway message on Discord and are not kept on the bot's server. Giveaway records are deleted automatically 30 days after the giveaway is drawn or cancelled; a giveaway that is never drawn is deleted 90 days after it was posted.</p>
-  <p><strong>Content from other users:</strong> Some features send content that someone else wrote to OpenAI at your request — for example, right-clicking a message and choosing "Translate this message", or quoting a message with <code>咋办这是什么</code> so 咋办 can explain it. That content is used only to answer your request.</p>
+  <p><strong>Content from other users:</strong> Some features send content that someone else wrote to OpenAI at your request — for example, right-clicking a message and choosing "Translate this message" or "Zaban, what's this?", or quoting a message with <code>咋办这是什么</code> so 咋办 can explain it. That content is used only to answer your request.</p>
   <p><strong>Public leaderboards (The Wall of Fortune):</strong> Your daily fortune check-in statistics, together with your Discord display name and username, may be shown on a <strong>public, server-visible leaderboard</strong> ("运势墙 / The Wall of Fortune") to other members of the same server. Leaderboards are <strong>per-server</strong> — only that server's members' data is shown within that server. You can <strong>hide your identity</strong> on the public leaderboard at any time using the anonymity toggle shown with your fortune result; once hidden, your name and username are replaced with an anonymous placeholder. Other features may display only non-personal, aggregate totals (for example, server-wide or global counts of how many times a command has been used), which are not linked to any individual.</p>
   <p><strong>Shareable profile cards:</strong> Using the 📤 Share button on your profile card (opened via <code>/mycard</code>, <code>/hellohowareyou</code>, or the <code>咋办我是谁</code> message trigger), the bot can compose your profile information — your self-provided card fields, your Discord display name and avatar, your showcased gacha item, and (optionally) your current day's fortune snapshot — into a single image. This image is generated on demand and held only briefly in the server's memory (a short-lived cache); it is not stored on disk. The preview is shown <strong>only to you</strong> by default — the card is made visible to others only if <strong>you</strong> choose to post it to a channel yourself.</p>
 
   <h2>2. Data Storage</h2>
   <p>Collected data is stored as follows:</p>
   <ul>
-    <li>Conversation histories and summaries are retained for a maximum of <strong>30 days of inactivity</strong>: if you do not use <code>/ask</code> for 30 days, your stored conversation history and summary are automatically deleted. You can also delete them at any time with <code>/reset</code>.</li>
+    <li>Conversation histories and summaries are retained for a maximum of <strong>30 days of inactivity</strong>: if you do not use <code>/ask</code> for 30 days, your stored conversation history and summary are automatically deleted. You can also delete them at any time with <code>/reset</code>. The same applies to the separate conversations kept inside a Zaban barrier; they are also deleted when the barrier is removed or its thread / channel is deleted.</li>
+    <li>Barrier settings are stored until the barrier is removed or its thread / channel is deleted.</li>
+    <li>Channel alert subscriptions are stored until an admin turns the alerts off or the channel is deleted.</li>
     <li>Role settings and profile card data are stored persistently until deleted by the user or developer.</li>
     <li>Your language preference is stored persistently until you change it via <code>/language</code> or request deletion.</li>
     <li>Trivia statistics are stored persistently until reset by the user.</li>
     <li>Your timezone offset and gift records (including the giver's name shown on a gift) are stored persistently until deleted upon request.</li>
     <li>Giveaway records are deleted automatically 30 days after the giveaway is drawn or cancelled, or 90 days after posting if it is never drawn.</li>
     <li>Daily fortune check-in data (streak counts, personal records) and gacha data (Zacoin balances, fragment counts, collected items, pity counters) are stored persistently until deleted upon user request.</li>
-    <li>Temporary query cache (e.g., Reddit post cache, NeoDB query cache, cold-knowledge content cache from Reddit / Wikipedia / Futility Closet) may be stored server-side for up to 24 hours to improve response performance. This cache is non-personal and not linked to individual user identities.</li>
+    <li>Temporary query cache (e.g., Reddit post cache, NeoDB and Steam query cache, IsThereAnyDeal game lookups, cold-knowledge content cache from Reddit / Wikipedia / Futility Closet, translated game news) may be stored server-side for up to 30 days to improve response performance. This cache is non-personal and not linked to individual user identities.</li>
     <li>Your Discord user ID may be temporarily stored in memory (not on disk) during an active bot session for rate-limiting purposes — for example, to enforce cooldowns on interactive buttons such as the "再来一条" (fetch again) button in <code>/dailyfact</code>. This data is cleared when the bot restarts.</li>
     <li>Bot activity logs are retained under the following schedule:
       <ul>
@@ -354,8 +359,9 @@ footer a, footer button {
     <li>Generating shareable profile card images at your request</li>
     <li>Operating the daily fortune check-in system, virtual currency economy, gifts, and public Wall of Fortune leaderboards</li>
     <li>Running giveaways: collecting entrants and drawing winners</li>
+    <li>Running Zaban barriers and the channel alerts that server admins turn on</li>
     <li>Enforcing content guidelines and preventing abuse</li>
-    <li>Debugging and ensuring bot performance</li>
+    <li>Debugging, ensuring bot performance, and understanding how the bot is used</li>
   </ul>
 
   <h2>4. Data Sharing</h2>
@@ -364,16 +370,19 @@ footer a, footer button {
     <li><strong>Web search:</strong> when you ask <code>/ask</code> about something current (or turn on its <code>search</code> option, or use a trigger like <code>咋办搜一下</code>), your question may be passed to OpenAI's web search tool, which searches the public web to answer it.</li>
     <li><strong>Content moderation:</strong> your input to AI features (including attached images) is checked with OpenAI's moderation API before a response is generated.</li>
     <li><strong>Time parsing:</strong> the time description you enter in <code>/timestamp</code> is sent to OpenAI to interpret it.</li>
+    <li><strong>Game news translation:</strong> public headlines and summaries for <code>/news gamenews</code> are sent to OpenAI to be translated. No user data is included.</li>
   </ul>
   <p>In addition, certain commands send query requests to the following third-party services. These requests may include search terms or command options you provide, but do not include personal profile data:</p>
   <ul>
-    <li><strong>Reddit</strong> – for the <code>/aww</code> command (fetches public hot posts from curated animal-themed subreddits; only non-NSFW, non-stickied posts are used) and <code>/dailyfact</code> (fetches public top posts from r/todayilearned and r/mildlyinteresting; only non-NSFW posts are used)</li>
-    <li><strong>Steam</strong> – for the <code>/steam</code> command</li>
+    <li><strong>Reddit</strong> – for the <code>/aww</code> command (fetches public hot posts from curated animal-themed subreddits; only non-NSFW, non-stickied posts are used) and <code>/dailyfact</code> (fetches public top posts from r/todayilearned and r/mildlyinteresting; only non-NSFW posts are used). Reddit videos are downloaded and re-uploaded to Discord so they can play there</li>
+    <li><strong>Steam</strong> – for the <code>/steam</code> command (prices, review statistics, screenshots) and the extra details on <code>/news freegames</code> alerts</li>
+    <li><strong>IsThereAnyDeal</strong> – for <code>/news freegames</code> and the all-time low shown by <code>/steam</code> (sends the Steam game ID and a country code for the selected region; no user data)</li>
+    <li><strong>電ファミニコゲーマー (news.denfaminicogamer.jp)</strong> – for <code>/news gamenews</code> (fetches the site's public RSS feed; no user-provided input is sent)</li>
     <li><strong>NeoDB</strong> – for the <code>/neodb</code> and <code>/roll media</code> commands</li>
     <li><strong>Bangumi (bgm.tv)</strong> – for the <code>/bangumi</code> and <code>/roll bangumi</code> commands</li>
     <li><strong>Wikipedia</strong> – for the <code>/roll wiki</code> command and <code>/dailyfact</code> (fetches article summaries and thumbnails from the Wikipedia REST API)</li>
     <li><strong>Futility Closet</strong> – for the <code>/dailyfact</code> command (fetches public RSS feed entries from futilitycloset.com)</li>
-    <li><strong>Open Trivia Database</strong> – for the <code>/trivia</code> command</li>
+    <li><strong>Open Trivia Database</strong> and <strong>The Trivia API</strong> – for the <code>/trivia</code> command (only the category and difficulty you pick are sent)</li>
     <li><strong>萌娘百科 (MoeGirl, moegirl.icu)</strong> – for the <code>/moewiki</code> and <code>/roll moewiki</code> commands</li>
     <li><strong>The Metropolitan Museum of Art, the Art Institute of Chicago, and the Cleveland Museum of Art</strong> – for the <code>/art</code> command (fetches random open-access artworks; no user-provided input is sent)</li>
     <li><strong>TheMealDB</strong> – for the daily fortune's random "what to eat today" suggestion (no user-provided input is sent)</li>
@@ -383,7 +392,9 @@ footer a, footer button {
   <h2>5. Data Deletion</h2>
   <p>You may request deletion of your stored data as follows:</p>
   <ul>
-    <li><strong>Conversation history, summaries, and role settings:</strong> Use the <code>/reset</code> command at any time. Conversation histories and summaries also expire automatically after 30 days of inactivity (see Section 2).</li>
+    <li><strong>Conversation history, summaries, and role settings:</strong> Use the <code>/reset</code> command at any time. Conversation histories and summaries also expire automatically after 30 days of inactivity (see Section 2). Inside a Zaban barrier, <code>/reset</code> clears only your conversation in that barrier; used anywhere else, it clears your barrier conversations too.</li>
+    <li><strong>Barrier settings:</strong> The thread's starter or a server admin can remove a barrier at any time by posting <code>咋办结界</code> there.</li>
+    <li><strong>Channel alert subscriptions:</strong> Server admins can turn them off at any time with <code>/news freegames</code> or <code>/news gamenews</code> (the developer can also turn them off); they are also removed when the channel is deleted.</li>
     <li><strong>Trivia statistics:</strong> Use the <code>/resettrivia</code> command at any time.</li>
     <li><strong>Language preference:</strong> You can change it at any time with the <code>/language</code> command. It is not cleared by <code>/reset</code>; to have it deleted, contact the developer directly (see Section 8).</li>
     <li><strong>Profile card data, fortune check-in records, Zacoin balances, and gacha data:</strong> Contact the developer directly (see Section 8) to request deletion. These cannot currently be deleted via bot command. Your showcased gacha items can be changed or removed at any time directly from your profile card. To hide your name from the public Wall of Fortune leaderboard, use the anonymity toggle shown with your fortune result (this takes effect immediately on refresh).</li>
