@@ -509,6 +509,7 @@ const UI = {
   badge2026jun: { zh: "大更新", en: "Major Update", ja: "大型アップデート" },
   badge2025:  { zh: "初版上线", en: "Launch", ja: "初版リリース" },
   /* 月份标签：与年份并排显示的小字。en/ja 不能沿用中文「月」，故走 UI 表而非硬编码进 year 字符串。 */
+  mon12: { zh: "12 月", en: "December", ja: "12月" },
   mon11: { zh: "11 月", en: "November", ja: "11月" },
   mon10: { zh: "10 月", en: "October", ja: "10月" },
   mon9: { zh: "9 月", en: "September", ja: "9月" },
@@ -518,9 +519,63 @@ const UI = {
   badge2026sep: { zh: "多语言 & 稳定性 · 联网搜索", en: "i18n & Stability · Web Search", ja: "多言語＆安定性・ウェブ検索" },
   badge2026oct: { zh: "抽奖 · 时间戳 · 结界", en: "Giveaways · Timestamps · Barriers", ja: "抽選・タイムスタンプ・結界" },
   badge2026nov: { zh: "限免 & 游戏情报", en: "Free Games & Game News", ja: "無料配布＆ゲーム情報" },
+  badge2026dec: { zh: "综合情报", en: "General News", ja: "総合ニュース" },
 };
 
 const YEARS = [
+  {
+    year: "2026",
+    month: "mon12",
+    badge: "badge2026dec",
+    sections: [
+      {
+        type: "cards",
+        h: { zh: "✨ 新增命令", en: "✨ New Commands", ja: "✨ 新コマンド" },
+        items: [
+          { emoji: "🗞️", name: "/news general", desc: {
+            zh: "游戏以外的新鲜事：科技、科学、自然动物、宇宙，还有一些新奇小事。来源有 Solidot、Futurity、Smithsonian、Guardian、New Scientist、NASA 等，英文的会附上翻译。用法和游戏情报一样，可以只看某个来源，管理员也能在频道开推送",
+            en: "News beyond games: tech, science, nature & animals, space, and some odd little stories, from Solidot, Futurity, Smithsonian, the Guardian, New Scientist, NASA and more, with a translation alongside. Works just like game news — pick a source if you like, and admins can turn on alerts in a channel",
+            ja: "ゲーム以外の新しい話題：テクノロジー、科学、自然と動物、宇宙、それにちょっと変わった話まで。情報元は Solidot、Futurity、Smithsonian、Guardian、New Scientist、NASA などで、翻訳もいっしょに届くよ。使い方はゲーム情報と同じで、情報元で絞り込めるし、管理者はチャンネルで通知をオンにもできるよ" } },
+        ],
+      },
+      {
+        type: "list",
+        h: { zh: "✨ 更好用了", en: "✨ Quality of Life", ja: "✨ 使いやすさの改善" },
+        items: [
+          { zh: "<code>/ask</code> 一次最多可以带 10 张图了",
+            en: "<code>/ask</code> can now take up to 10 images at once",
+            ja: "<code>/ask</code> に一度で最大10枚まで画像をつけられるように" },
+          { zh: "回复别人的消息再用「咋办」问问题，咋办会把那条消息的内容一起看",
+            en: "Reply to someone's message with a 咋办 question, and 咋办 reads that message along with it",
+            ja: "誰かのメッセージに返信して「咋办」で質問すると、そのメッセージの中身もいっしょに読むよ" },
+          { zh: "<code>/ask</code> 上网查过的回答，来源会单独列成一条消息",
+            en: "When <code>/ask</code> looks things up online, the sources come as their own message",
+            ja: "<code>/ask</code> がネットで調べたときは、情報元を別のメッセージにまとめて送るよ" },
+          { zh: "情报里的配图如果是虫子、蛇、密集图这类，会先打上遮挡，点开才看得到",
+            en: "News pictures of bugs, snakes, clusters of holes and the like are blurred first — click to see them",
+            ja: "ニュースの画像が虫・ヘビ・集合体みたいなものだったら、先にぼかすよ。クリックすると見られるよ" },
+          { zh: "咋办叫你「去用斜杠命令」的时候，命令可以直接点了",
+            en: "When 咋办 tells you to use a slash command, you can click the command right there",
+            ja: "咋办が「スラッシュコマンドを使ってね」と言うとき、そのコマンドをそのままクリックできるように" },
+          { zh: "运势卡换季了~",
+            en: "The fortune card changed into its seasonal outfit~",
+            ja: "運勢カードが季節の衣替えをしたよ~" },
+        ],
+      },
+      {
+        type: "list",
+        h: { zh: "🔧 问题修复", en: "🔧 Bug Fixes", ja: "🔧 バグ修正" },
+        items: [
+          { zh: "<code>/ask</code> 的回答被 OpenAI 的内容过滤中途掐断时，会说一声，不再莫名其妙停在半句",
+            en: "When OpenAI's content filter cuts an <code>/ask</code> answer off partway, 咋办 now says so instead of just stopping mid-sentence",
+            ja: "<code>/ask</code> の返事が OpenAI のコンテンツフィルターで途中で止められたとき、そう伝えるように。文の途中で急に止まらなくなったよ" },
+          { zh: "修复 <code>/neodb</code> 查曲目很多的专辑时整条查不出来",
+            en: "Fixed <code>/neodb</code> failing entirely on albums with very long track lists",
+            ja: "<code>/neodb</code> で曲数がとても多いアルバムを調べると何も出なかった問題を修正" },
+        ],
+      },
+    ],
+  },
   {
     year: "2026",
     month: "mon11",

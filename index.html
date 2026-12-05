@@ -1438,6 +1438,7 @@ footer .paw-pop { color: var(--gold-light); }
         <tr class="group-header"><td colspan="2">📰 资讯</td></tr>
         <tr><td><code>/news freegames</code></td><td><span class="cmd-desc">Steam / Epic 限免一览，管理员可以在频道开限免推送</span><span class="cmd-egline"><span class="eg-tag">试试</span><code class="ge-input">咋办喜加一</code><code class="ge-input">咋办限免</code></span></td></tr>
         <tr><td><code>/news gamenews</code></td><td><span class="cmd-desc">看看最近的游戏新闻（原文 + 翻译），可以只看某个来源；管理员可以在频道开推送，翻译语言和来源都能自己选。New Games Hub 每天晚上 8 点（北京时间）发一份新游戏简报图</span></td></tr>
+        <tr><td><code>/news general</code></td><td><span class="cmd-desc">综合情报：科技、科学、自然动物、宇宙和一些新奇小事，用法和游戏情报一样，可以只看某个来源，管理员也能在频道开推送</span></td></tr>
         <tr class="group-header"><td colspan="2">🎲 随机 /roll</td></tr>
         <tr><td><code>/roll number</code></td><td><span class="cmd-desc">随机整数（自定范围与次数）</span></td></tr>
         <tr><td><code>/roll dish</code></td><td><span class="cmd-desc">随机中国料理推荐</span><span class="cmd-egline"><span class="eg-tag">试试</span><code class="ge-input">咋办吃什么</code></span></td></tr>
@@ -2072,7 +2073,7 @@ document.querySelectorAll(".btn-primary, .btn-secondary").forEach(b =>
     "/imageconvert":null, "/fortunewall":null, "/gift":null,
     "/msg welcomemsg":null, "/msg drinkwater":null, "/settimezone":null,
     "/timestamp":null, "/giveaway start":null, "/giveaway list":null,
-    "/news freegames":null, "/news gamenews":null,
+    "/news freegames":null, "/news gamenews":null, "/news general":null,
   };
 
   /* 每个有数据的行，在自己的最后一格里挂一个小字元素（含走路猫）。
@@ -2524,6 +2525,7 @@ const I18N_CMDS = {
   "/steam":        { en: "Steam game search — prices and discounts, all-time low, reviews, release date and screenshots", ja: "Steam ゲーム検索。価格と割引、過去最安値、レビュー、発売日、スクリーンショットまで見られるよ" },
   "/news freegames": { en: "Steam / Epic free games list; admins can turn on free-game alerts in a channel", ja: "Steam / Epic の無料配布一覧。管理者はチャンネルで無料配布の通知をオンにできるよ" },
   "/news gamenews":  { en: "Recent game news (original + translation), optionally from one source; admins can turn on alerts in a channel and pick the translation language and sources. New Games Hub comes as one picture digest of new games every day at 8 PM (UTC+8)", ja: "最近のゲームニュース（原文＋翻訳）。情報元で絞り込めるよ。管理者はチャンネルで通知をオンにできて、翻訳の言語と情報元も選べるよ。New Games Hub は毎日 21 時（日本時間）に新作ゲームのまとめ画像を送るよ" },
+  "/news general":   { en: "General news: tech, science, nature & animals, space and odd little stories. Works just like game news — pick a source if you like, and admins can turn on alerts in a channel", ja: "総合ニュース：テクノロジー、科学、自然と動物、宇宙、ちょっと変わった話題まで。使い方はゲーム情報と同じで、情報元で絞り込めるよ。管理者はチャンネルで通知をオンにもできるよ" },
   "/moewiki":      { en: "Search Moegirlpedia with automatic infobox screenshots", ja: "萌娘百科を検索、infobox の自動スクショ付き" },
   "/roll number":  { en: "Random integers (custom range and count)", ja: "ランダムな整数（範囲・回数指定可）" },
   "/roll dish":    { en: "Random Chinese dish recommendation", ja: "ランダムな中華料理のおすすめ" },

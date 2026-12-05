@@ -282,8 +282,8 @@ footer a, footer button {
   <div class="page-header-inner">
     <div class="page-eyebrow">Legal</div>
     <h1>Terms of Service</h1>
-    <p class="sub">These Terms govern your use of Echo's Bot (also referred to as "咋办bot"), a Discord bot providing AI chat, daily fortunes and tarot readings, a virtual gacha machine, book / film / game lookups, free-game alerts and game news, giveaways, and other community tools. By using this bot, you agree to comply with these Terms.</p>
-    <p class="sub" style="margin-top:0.5rem;">Last updated: November 23, 2026</p>
+    <p class="sub">These Terms govern your use of Echo's Bot (also referred to as "咋办bot"), a Discord bot providing AI chat, daily fortunes and tarot readings, a virtual gacha machine, book / film / game lookups, free-game alerts, game and general news, giveaways, and other community tools. By using this bot, you agree to comply with these Terms.</p>
+    <p class="sub" style="margin-top:0.5rem;">Last updated: December 6, 2026</p>
   </div>
 </div>
 
@@ -295,7 +295,7 @@ footer a, footer button {
   <h2>2. Usage</h2>
   <p>Echo's Bot is provided as-is for entertainment and informational purposes. Users are expected to use the bot respectfully and not exploit or abuse its functionality.</p>
   <p>AI-generated responses (including GPT replies, tarot interpretations, and fortune results) are for entertainment purposes only and do not constitute professional advice of any kind, including but not limited to medical, legal, financial, or psychological advice. Divination results (including tarot readings and daily fortunes) are purely for entertainment and should not be relied upon as predictions or guidance of any kind.</p>
-  <p>Translations made by the bot — including the translated game news in <code>/news gamenews</code> — are machine-generated and may be inaccurate. Treat them as a reference and check the original when it matters.</p>
+  <p>Translations made by the bot — including the translated news in <code>/news gamenews</code> and <code>/news general</code> — are machine-generated and may be inaccurate. Treat them as a reference and check the original when it matters.</p>
 
   <h2>3. Virtual Currency and Gacha System</h2>
   <p>Echo's Bot includes a virtual currency system ("Zacoins" / 咋办币) and a gacha (randomized reward) system accessible via <code>/gacha</code> and <code>/fortune</code>.</p>
@@ -316,8 +316,8 @@ footer a, footer button {
 
   <h2>5. Channel Alerts and Zaban Barriers</h2>
   <ul>
-    <li>Server admins can turn on channel alerts (<code>/news freegames</code>, <code>/news gamenews</code>). Whoever turns them on is responsible for them being appropriate for that channel, and can turn them off at any time.</li>
-    <li>Game news shows only each article's headline, summary and image, with a link back to the original. The New Games Hub daily digest puts each game's name, the site's short introduction and its cover into one picture, with a link back to each game's page. The articles and introductions themselves belong to their publishers.</li>
+    <li>Server admins can turn on channel alerts (<code>/news freegames</code>, <code>/news gamenews</code>, <code>/news general</code>). Whoever turns them on is responsible for them being appropriate for that channel, and can turn them off at any time.</li>
+    <li>Game and general news show each article's headline, summary and image, with a link back to the original; for sources whose articles are only a short paragraph (such as Solidot), the whole article is shown. Pictures that might upset people (insects, snakes and the like) are covered with a spoiler blur. The New Games Hub daily digest puts each game's name, the site's short introduction and its cover into one picture, with a link back to each game's page. The articles and introductions themselves belong to their publishers.</li>
     <li>A Zaban barrier (<code>咋办结界</code>) changes how 咋办 talks to everyone in that thread or channel. Whoever sets it up is responsible for its content; barrier settings go through the same content moderation as other AI input and must follow these Terms.</li>
   </ul>
 
@@ -336,11 +336,12 @@ footer a, footer button {
   <h2>7. Third-Party Services</h2>
   <p>Echo's Bot integrates with the following third-party services to provide its features:</p>
   <ul>
-    <li><strong>OpenAI</strong> – Powers AI chat (including web search), translation (including game news), tarot and fortune readings, time parsing for <code>/timestamp</code>, and content moderation. Your messages are transmitted to OpenAI's API and are subject to <a href="https://openai.com/policies/terms-of-use">OpenAI's Terms of Use</a>.</li>
+    <li><strong>OpenAI</strong> – Powers AI chat (including web search), translation (including game and general news), checking news and <code>/dailyfact</code> pictures for content that might upset people, introductions for <code>/art</code>, tarot and fortune readings, time parsing for <code>/timestamp</code>, and content moderation. Your messages are transmitted to OpenAI's API and are subject to <a href="https://openai.com/policies/terms-of-use">OpenAI's Terms of Use</a>.</li>
     <li><strong>Reddit</strong> – Used for the <code>/aww</code> command and <code>/dailyfact</code> to fetch public posts. Only non-NSFW, non-stickied posts with sufficient community engagement are used.</li>
     <li><strong>Steam</strong> – Used for the <code>/steam</code> command and <code>/news freegames</code> alerts to retrieve game prices, review statistics, screenshots and other store information, and for the game covers in the New Games Hub daily digest.</li>
     <li><strong>IsThereAnyDeal</strong> – Used for <code>/news freegames</code> and the all-time low shown by <code>/steam</code>.</li>
     <li><strong>電ファミニコゲーマー, 机核 (gcores), Thinky Games and New Games Hub</strong> – Used for <code>/news gamenews</code> to retrieve each site's public news feed.</li>
+    <li><strong>Solidot, Futurity, Smithsonian Magazine, The Guardian, New Scientist, SoraNews24, Retraction Watch, NASA, Universe Today and EarthSky</strong> – Used for <code>/news general</code> to retrieve each site's public news feed.</li>
     <li><strong>NeoDB</strong> – Used for the <code>/neodb</code> and <code>/roll media</code> commands to retrieve media information.</li>
     <li><strong>Bangumi (bgm.tv)</strong> – Used for the <code>/bangumi</code> and <code>/roll bangumi</code> commands to retrieve anime, book, game, and music information.</li>
     <li><strong>Open Trivia Database</strong> and <strong>The Trivia API</strong> – Used for the <code>/trivia</code> command.</li>
