@@ -11,11 +11,11 @@
 Follow me and learn nothing new every day<br>
 フォローしても何も学べないにゃん
 
-<a href="https://discord.com/oauth2/authorize?client_id=1247835257189957673&amp;permissions=277025770560&amp;scope=bot+applications.commands"><img src="https://img.shields.io/badge/Invite%20%E5%92%8B%E5%8A%9E-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="邀请咋办 Invite" height="32"></a>
-<a href="https://zabanbot.moe/"><img src="https://img.shields.io/badge/zabanbot.moe-E8A317?style=for-the-badge" alt="官网 Website" height="32"></a>
-<a href="https://zabanbot.moe/changelog.html"><img src="https://img.shields.io/badge/Changelog-8B7A5E?style=for-the-badge" alt="更新日志 Changelog" height="32"></a>
-<a href="https://top.gg/bot/1247835257189957673"><img src="https://img.shields.io/badge/Top.gg-FF3366?style=for-the-badge" alt="Top.gg" height="32"></a>
-<a href="https://ko-fi.com/G2G11H5VMC"><img src="https://img.shields.io/badge/Ko--fi-FF6433?style=for-the-badge&amp;logo=kofi&amp;logoColor=white" alt="Ko-fi" height="32"></a>
+<a href="https://discord.com/oauth2/authorize?client_id=1247835257189957673&amp;permissions=277025770560&amp;scope=bot+applications.commands"><img src="screenshots/btn-invite.svg" alt="邀请咋办 Invite" height="42"></a>
+<a href="https://zabanbot.moe/"><img src="screenshots/btn-website-light.svg" alt="官网 Website" height="42"></a>
+<a href="https://zabanbot.moe/changelog.html"><img src="screenshots/btn-changelog.svg" alt="更新日志 Changelog" height="42"></a>
+<a href="https://top.gg/bot/1247835257189957673"><img src="screenshots/btn-topgg.svg" alt="投票 Top.gg" height="42"></a>
+<a href="https://ko-fi.com/G2G11H5VMC"><img src="screenshots/btn-kofi.svg" alt="投喂咋办 Ko-fi" height="42"></a>
 
 </div>
 
