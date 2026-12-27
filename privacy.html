@@ -291,7 +291,7 @@ footer a, footer button {
     <div class="page-eyebrow">Legal</div>
     <h1>Privacy Policy</h1>
     <p class="sub">This Privacy Policy describes how Echo's Bot (also referred to as "咋办Bot") collects, uses, and protects your information when you interact with the bot on Discord.</p>
-    <p class="sub" style="margin-top:0.5rem;">Last updated: December 6, 2026</p>
+    <p class="sub" style="margin-top:0.5rem;">Last updated: December 27, 2026</p>
   </div>
 </div>
 
@@ -346,7 +346,7 @@ footer a, footer button {
       </ul>
     </li>
     <li><strong>Content moderation records:</strong> input that is blocked by content moderation (see Section 4) is recorded in full in the bot's logs and reported to the developer's private monitoring channel for review; input that was flagged but allowed through is recorded in the logs only. These records follow the log retention schedule above.</li>
-    <li><strong>Blocked users:</strong> if a user is banned from the bot for misuse, their user ID, display name, username, avatar URL and the reason are recorded until the ban is lifted.</li>
+    <li><strong>Blocked users:</strong> if a user is banned from the bot for misuse, their user ID, display name, username, avatar URL and the reason are recorded until the ban is lifted. If a server is blocked, its ID, name and the reason are recorded in the same way. When the bot is added to a server, it checks whether the server, its owner, or the person who invited it (read from the audit log, if the bot is allowed to see it) is blocked, and leaves if so.</li>
     <li><strong>Encryption at rest:</strong> all persistently stored data described above (including conversation histories and logs) is kept on an encrypted storage volume on a single access-controlled private server operated by the developer.</li>
   </ul>
 
@@ -370,6 +370,7 @@ footer a, footer button {
     <li><strong>Web search:</strong> when you ask <code>/ask</code> about something current (or turn on its <code>search</code> option, or use a trigger like <code>咋办搜一下</code>), your question may be passed to OpenAI's web search tool, which searches the public web to answer it.</li>
     <li><strong>Content moderation:</strong> your input to AI features (including attached images) is checked with OpenAI's moderation API before a response is generated.</li>
     <li><strong>Time parsing:</strong> the time description you enter in <code>/timestamp</code> is sent to OpenAI to interpret it.</li>
+    <li><strong>Dictionary lookups:</strong> for <code>/dict</code>, the word you enter is sent to OpenAI when you switch to another language's tab or when the dictionaries have no entry for it, to find matching words. If you choose to show a translation, the dictionary text on screen is sent to be translated. Urban Dictionary entries are checked with the moderation API, and ones that may be offensive are hidden behind a spoiler.</li>
     <li><strong>News translation:</strong> public headlines and summaries (or, for very short articles, the whole article) for <code>/news gamenews</code> and <code>/news general</code> (including the game names and introductions in the New Games Hub daily digest) are sent to OpenAI to be translated. No user data is included.</li>
     <li><strong>Image check:</strong> the public pictures that come with news items and <code>/dailyfact</code> are scaled down and sent to OpenAI to check whether they might upset people (insects, snakes, clusters of holes and the like); if so, the picture is covered with a spoiler blur. No user data is included.</li>
     <li><strong>Artwork introductions:</strong> for <code>/art</code>, the artwork's public image and catalogue information are sent to OpenAI to write its short introduction. No user data is included.</li>
@@ -387,6 +388,7 @@ footer a, footer button {
     <li><strong>Futility Closet</strong> – for the <code>/dailyfact</code> command (fetches public RSS feed entries from futilitycloset.com)</li>
     <li><strong>Open Trivia Database</strong> and <strong>The Trivia API</strong> – for the <code>/trivia</code> command (only the category and difficulty you pick are sent)</li>
     <li><strong>萌娘百科 (MoeGirl, moegirl.icu)</strong> – for the <code>/moewiki</code> and <code>/roll moewiki</code> commands</li>
+    <li><strong>Wiktionary</strong> (English, Chinese and Japanese editions), <strong>Free Dictionary API</strong> (freedictionaryapi.com), <strong>萌典 (moedict.tw)</strong> and <strong>Urban Dictionary</strong> – for the <code>/dict</code> command (sends the word being looked up)</li>
     <li><strong>The Metropolitan Museum of Art, the Art Institute of Chicago, and the Cleveland Museum of Art</strong> – for the <code>/art</code> command (fetches random open-access artworks; no user-provided input is sent)</li>
     <li><strong>TheMealDB</strong> – for the daily fortune's random "what to eat today" suggestion (no user-provided input is sent)</li>
   </ul>
